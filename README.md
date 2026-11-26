@@ -8,7 +8,7 @@ Dashboard de análise de vendas de bicicletas entre 2013 e 2016, feito no Power 
 
 Parti de quatro planilhas (vendas e manufatura, divididas em 2013–2014 e 2015–2016) e montei um relatório para responder perguntas simples de negócio: como as vendas evoluem, onde elas se concentram e qual a margem de lucro.
 
-[Ver relatório em PDF](docs/relatorio-vendas-bicicletas.pdf)
+[Saiba mais sobre o projeto](docs/relatorio-vendas.pdf)
 
 Este é um projeto de estudo. Os dados originais não estão publicados neste repositório; o foco aqui é mostrar o processo, as decisões e as medidas.
 
